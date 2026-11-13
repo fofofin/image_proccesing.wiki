@@ -39,7 +39,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 ### Tabla Comparativa de Tiempos (en segundos)
 
-| Hilos (`num_threads`) | PC-1 (Mac) | PC-2 | PC-3 |
+| Hilos (`num_threads`) | PC-1 | PC-2 | PC-3 |
 | :---: | :---: | :---: | :---: |
 | **1 (Secuencial)** | `31.023 s` | `78.667 s` | `183.436 s` |
 | **2 hilos** | `17.092 s` | `41.270 s` | `101.804 s` |
