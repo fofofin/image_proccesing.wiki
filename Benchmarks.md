@@ -39,12 +39,12 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 | Hilos (`num_threads`) | PC-1 (Mac) | PC-2 | PC-3 |
 | :---: | :---: | :---: | :---: |
-| **1 (Secuencial)** | `--.-- s` | `--.-- s` | `--.-- s` |
-| **2 hilos** | `--.-- s` | `--.-- s` | `--.-- s` |
-| **4 hilos** | `--.-- s` | `--.-- s` | `--.-- s` |
-| **6 hilos** | `--.-- s` | `--.-- s` | `--.-- s` |
-| **8 hilos** | `--.-- s` | `--.-- s` | `--.-- s` |
-| **10 hilos** | `12.08 s`* | `--.-- s` | `--.-- s` |
+| **1 (Secuencial)** | `31.023 s` | `78.667 s` | `--.-- s` |
+| **2 hilos** | `17.092 s` | `41.270 s` | `--.-- s` |
+| **4 hilos** | `15.602 s` | `31.548 s` | `--.-- s` |
+| **6 hilos** | `14.480 s` | `29.039 s` | `--.-- s` |
+| **8 hilos** | `12.708 s` | `22.650 s` | `--.-- s` |
+| **10 hilos** | `12.077 s`* | `21.609 s` | `--.-- s` |
 
 *\*Nota: En la prueba preliminar de 10 hilos en PC-1 se procesaron 8 de las 10 imágenes del lote (48 archivos generados).*
 
