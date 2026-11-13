@@ -25,11 +25,11 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 ## 2. Especificaciones del Hardware Evaluado
 
-| ID | Equipo | Procesador (CPU) | Núcleos / Hilos | Memoria RAM | Almacenamiento | Sistema Operativo |
+| ID | Equipo | Procesador (CPU) | Núcleos | Memoria RAM | Almacenamiento | Sistema Operativo |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| **PC-1** | **Mac (Principal)** | *Ej. Apple M2 / M3* | *8 / 8* | *16 GB* | *SSD NVMe* | *macOS* |
-| **PC-2** | **[Nombre Equipo 2]** | *Ej. Intel Core i7-12700H* | *14 / 20* | *16 GB* | *SSD NVMe* | *Windows 11 / Linux* |
-| **PC-3** | **[Nombre Equipo 3]** | *Ej. AMD Ryzen 5 5600X* | *6 / 12* | *16 GB* | *SSD SATA* | *Ubuntu Linux* |
+| **PC-1** | **MacBook Air M5** | *M5* | *10* | *16 GB* | *SSD NVMe* | *macOS* |
+| **PC-2** | **HP** | *AMD Ryzen 7* | *14 / 20* | *16 GB* | *SSD NVMe* | *Windows 11* |
+| **PC-3** | **[Nombre Equipo 3]** | *Ej. AMD Ryzen 5 5600X* | *6 / 12* | *16 GB* | *SSD SATA* | *Windows 11* |
 
 ---
 
