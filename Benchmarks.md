@@ -28,7 +28,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | ID | Equipo | Procesador (CPU) | Núcleos | Memoria RAM | Almacenamiento | Sistema Operativo |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
 | **PC-1** | **MacBook Air M5** | *M5* | *10* | *16 GB* | *SSD NVMe* | *macOS* |
-| **PC-2** | **HP** | *AMD Ryzen 7* | *14 / 20* | *16 GB* | *SSD NVMe* | *Windows 11* |
+| **PC-2** | **HP** | *AMD Ryzen 7* | *8* | *16 GB* | *SSD NVMe* | *Windows 11* |
 | **PC-3** | **[Nombre Equipo 3]** | *Ej. AMD Ryzen 5 5600X* | *6 / 12* | *16 GB* | *SSD SATA* | *Windows 11* |
 
 ---
@@ -57,11 +57,11 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | Hilos (`num_threads`) | PC-1 Speedup | PC-1 Eficiencia | PC-2 Speedup | PC-2 Eficiencia | PC-3 Speedup | PC-3 Eficiencia |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1 (Base)** | `1.00x` | `100 %` | `1.00x` | `100 %` | `1.00x` | `100 %` |
-| **2 hilos** | `--.--x` | `-- %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **4 hilos** | `--.--x` | `-- %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **6 hilos** | `--.--x` | `-- %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **8 hilos** | `--.--x` | `-- %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **10 hilos** | `--.--x` | `-- %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **2 hilos** | `1.81x` | `90 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **4 hilos** | `1.98x` | `50 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **6 hilos** | `2.14x` | `35 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **8 hilos** | `2.44x` | `30 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **10 hilos** | `2.56x` | `26 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
 
 ---
 
