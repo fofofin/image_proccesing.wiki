@@ -29,7 +29,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
 | **PC-1** | **MacBook Air M5** | *M5* | *10* | *16 GB* | *SSD NVMe* | *macOS* |
 | **PC-2** | **HP** | *AMD Ryzen 7* | *8* | *16 GB* | *SSD NVMe* | *Windows 11* |
-| **PC-3** | **[DELL]** | *AMD A9-9425 RADEON R5* | *5* | *8 GB* | *SSD SATA* | *Windows 11* |
+| **PC-3** | **[DELL]** | *AMD A9-9425 RADEON R5* | *5* | *8 GB* | *SSD SATA* | *Windows 10* |
 
 ---
 
