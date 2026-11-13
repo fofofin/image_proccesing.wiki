@@ -29,7 +29,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
 | **PC-1** | **MacBook Air M5** | *M5* | *10* | *16 GB* | *SSD NVMe* | *macOS* |
 | **PC-2** | **HP** | *AMD Ryzen 7* | *8* | *16 GB* | *SSD NVMe* | *Windows 11* |
-| **PC-3** | **[Nombre Equipo 3]** | *Ej. AMD Ryzen 5 5600X* | *6 / 12* | *16 GB* | *SSD SATA* | *Windows 11* |
+| **PC-3** | **[DELL]** | *AMD A9-9425 RADEON R5* | *5* | *8 GB* | *SSD SATA* | *Windows 11* |
 
 ---
 
@@ -39,12 +39,12 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 | Hilos (`num_threads`) | PC-1 (Mac) | PC-2 | PC-3 |
 | :---: | :---: | :---: | :---: |
-| **1 (Secuencial)** | `31.023 s` | `78.667 s` | `--.-- s` |
-| **2 hilos** | `17.092 s` | `41.270 s` | `--.-- s` |
-| **4 hilos** | `15.602 s` | `31.548 s` | `--.-- s` |
-| **6 hilos** | `14.480 s` | `29.039 s` | `--.-- s` |
-| **8 hilos** | `12.708 s` | `22.650 s` | `--.-- s` |
-| **10 hilos** | `12.077 s`* | `21.609 s` | `--.-- s` |
+| **1 (Secuencial)** | `31.023 s` | `78.667 s` | `183.436 s` |
+| **2 hilos** | `17.092 s` | `41.270 s` | `101.804 s` |
+| **4 hilos** | `15.602 s` | `31.548 s` | `145.871 s` |
+| **6 hilos** | `14.480 s` | `29.039 s` | `105.225 s` |
+| **8 hilos** | `12.708 s` | `22.650 s` | `111.449 s` |
+| **10 hilos** | `12.077 s`* | `21.609 s` | `99.382 s` |
 
 
 ---
@@ -55,11 +55,11 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | Hilos (`num_threads`) | PC-1 Speedup | PC-1 Eficiencia | PC-2 Speedup | PC-2 Eficiencia | PC-3 Speedup | PC-3 Eficiencia |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1 (Base)** | `1.00x` | `100 %` | `1.00x` | `100 %` | `1.00x` | `100 %` |
-| **2 hilos** | `1.81x` | `90 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **4 hilos** | `1.98x` | `50 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **6 hilos** | `2.14x` | `35 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **8 hilos** | `2.44x` | `30 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
-| **10 hilos** | `2.56x` | `26 %` | `--.--x` | `-- %` | `--.--x` | `-- %` |
+| **2 hilos** | `1.81x` | `90 %` | `1.9x` | `95 %` | `1.8x` | `90 %` |
+| **4 hilos** | `1.98x` | `50 %` | `2.49x` | `62 %` | `1.25x` | `31 %` |
+| **6 hilos** | `2.14x` | `35 %` | `2.71x` | `45 %` | `1.74x` | `29 %` |
+| **8 hilos** | `2.44x` | `30 %` | `3.47x` | `43 %` | `1.64x` | `20 %` |
+| **10 hilos** | `2.56x` | `26 %` | `3.64x` | `36 %` | `1.84x` | `18 %` |
 
 ---
 
