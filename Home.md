@@ -43,8 +43,9 @@ El desarrollo se divide en dos componentes principales que trabajan en conjunto:
 
 ## Equipo de Desarrollo
 
-* **[Tu Nombre]** — Desarrollo del motor en C, paralelización con OpenMP y pruebas de rendimiento.
-* **[Nombre de compañero(a) si aplica]** — *[Rol]*
+* **[Juliana López Carbonell - A01739515]** — Desarrollo de la APP en python.
+* **[Santiago Alejandro Muradáz Ramírez - A01739610]** — Desarrollo del benchmark e implementación de paralización con OpenMP
+* **[Adolfo Rodríguez Rodriguez - A01739189]** — Desarrollo de la librería de transformaciones.
 
-**Materia:** [Nombre de tu materia, ej. Programación Paralela / Sistemas Operativos]  
+**Materia:** [Implementación de Sistemas Embebidos Avanzados]  
 **Repositorio:** `[URL de tu repositorio en GitHub/GitLab]`
