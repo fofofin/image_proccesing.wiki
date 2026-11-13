@@ -71,8 +71,6 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 2. **Impacto de la Entrada/Salida (I/O Bound):**  
    Dado que cada ejecución lee ~700 MB y escribe ~4.2 GB en disco sin compresión, a partir de los 6–8 hilos el cuello de botella comienza a desplazarse del procesador (CPU) hacia el ancho de banda del almacenamiento (SSD) y las llamadas al sistema de archivos.
 
-3. **Ventaja del algoritmo separable en el Blur:**  
-   La descomposición del filtro *Box Blur* ($101 \times 101$) en dos pasadas unidimensionales redujo la complejidad de $O(N \cdot k^2)$ a $O(N \cdot k)$, permitiendo que las 60 transformaciones pesadas se completen en apenas ~12 segundos en hardware moderno.
 
 ---
 
