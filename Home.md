@@ -48,4 +48,4 @@ El desarrollo se divide en dos componentes principales que trabajan en conjunto:
 * **[Adolfo Rodríguez Rodriguez - A01739189]** — Desarrollo de la librería de transformaciones.
 
 **Materia:** [Implementación de Sistemas Embebidos Avanzados]  
-**Repositorio:** `[URL de tu repositorio en GitHub/GitLab]`
+**Repositorio:** `https://github.com/fofofin/image_proccesing`
