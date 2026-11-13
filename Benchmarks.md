@@ -46,13 +46,11 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 | **8 hilos** | `12.708 s` | `22.650 s` | `--.-- s` |
 | **10 hilos** | `12.077 s`* | `21.609 s` | `--.-- s` |
 
-*\*Nota: En la prueba preliminar de 10 hilos en PC-1 se procesaron 8 de las 10 imágenes del lote (48 archivos generados).*
 
 ---
 
 ### Tabla de Aceleración (*Speedup* / Eficiencia)
 
-> **Tip:** Divide el tiempo de **1 hilo** entre el tiempo de cada fila para llenar el *Speedup*.
 
 | Hilos (`num_threads`) | PC-1 Speedup | PC-1 Eficiencia | PC-2 Speedup | PC-2 Eficiencia | PC-3 Speedup | PC-3 Eficiencia |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
