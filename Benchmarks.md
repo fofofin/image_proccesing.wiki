@@ -35,7 +35,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 ## 3. Resultados por Número de Hilos
 
-![Gráfica de rendimiento](imagenes/bench.png)
+![Gráfica de rendimiento](imagenes/desc.jpeg)
 
 ### Tabla Comparativa de Tiempos (en segundos)
 
