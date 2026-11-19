@@ -9,7 +9,7 @@ En esta sección se documentan las pruebas de estrés y escalabilidad realizadas
 Para garantizar una comparación justa entre todos los equipos evaluados, se estandarizaron las siguientes condiciones de prueba:
 
 * **Lote de entrada:** 10 imágenes en formato BMP de 24 bits sin compresión (~70 MB por archivo, ~700 MB totales de lectura).
-* **Operaciones por imagen:** Se aplican 4 transformaciones de la librería (`inv_hor_color`, `inv_hor_bn`, `inv_ver_color`, `inv_ver_bn`).
+* **Operaciones por imagen:** Se aplican 8 transformaciones de la librería (`inv_hor_color`, `inv_hor_bn`, `inv_ver_color`, `inv_ver_bn`, `blur_color`, `blur_bn`, `bordes_dx`, `bordes_dy`).
 * **Volumen total generado:** 40 archivos de salida (~2.8 GB escritos en disco por cada ejecución completa).
 * **Estrategia de paralelización:** Paralelismo a nivel de archivo mediante `#pragma omp parallel`.
 * **Compilación:** Optimización `-O2` habilitada con soporte para OpenMP (`libomp` / `gomp`).
