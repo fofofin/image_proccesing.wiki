@@ -39,14 +39,14 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 ### Tabla Comparativa de Tiempos (en segundos)
 
-| Hilos (`num_threads`) | PC-1 Speedup | PC-1 Eficiencia | PC-2 Speedup | PC-2 Eficiencia | PC-3 Speedup | PC-3 Eficiencia |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 (Base) | 1.00x | 100% | 1.00x | 100% | 1.00x | 100% |
-| 2 hilos | 1.82x | 91% | 1.91x | 95% | 1.80x | 90% |
-| 4 hilos | 1.99x | 50% | 2.49x | 62% | 1.26x | 31% |
-| 6 hilos | 2.14x | 36% | 2.71x | 45% | 1.74x | 29% |
-| 8 hilos | 2.44x | 31% | 3.47x | 43% | 1.65x | 21% |
-| 10 hilos | 2.57x | 26% | 3.64x | 36% | 1.85x | 18% |
+| Hilos (`num_threads`) | PC-1 | PC-2 | PC-3 |
+| :--- | ---: | ---: | ---: |
+| 1 (Secuencial) | 97.316 s | 246.770 s | 575.418 s |
+| 2 hilos | 53.616 s | 129.459 s | 319.348 s |
+| 4 hilos | 48.942 s | 98.963 s | 457.581 s |
+| 6 hilos | 45.422 s | 91.092 s | 330.079 s |
+| 8 hilos | 39.864 s | 71.050 s | 349.603 s |
+| 10 hilos | 37.884 s | 67.785 s | 311.750 s |
 
 ---
 
