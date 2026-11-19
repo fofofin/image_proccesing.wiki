@@ -26,8 +26,7 @@ El desarrollo se divide en dos componentes principales que trabajan en conjunto:
 | `inv_hor_color` / `inv_hor_bn` | Reflexión horizontal (espejo) a color y en escala de grises. | $O(N)$ |
 | `inv_ver_color` / `inv_ver_bn` | Reflexión vertical a color y en escala de grises. | $O(N)$ |
 | `blur_color` / `blur_bn` | Desenfoque de caja (*Box Blur*) implementado en dos pasadas (horizontal + vertical) con kernel configurable. | $O(N \cdot k)$ |
-| `bordes_dx` | Detección de bordes horizontales mediante cambios de intensidad en el eje X. | $O(N)$ |
-| `bordes_dy` | Detección de bordes verticales mediante cambios de intensidad en el eje Y. | $O(N)$ |
+| `bordes_dx` / `bordes_dy` | Detección de bordes mediante cambios de intensidad. Horizontal y vertical y los cambios de intensidad se realizan en el  en el eje X y eje Y respectivamente. | $O(N)$ |
 
 > **Nota técnica:** La conversión a blanco y negro utiliza la fórmula estándar de luminancia perceptual:  
 > $$Y = 0.21R + 0.72G + 0.07B$$
