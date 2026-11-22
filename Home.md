@@ -59,11 +59,11 @@ Esta función utiliza el mismo procedimiento de desenfoque que blur_color, pero 
 
 ## border_dx
 
-Descripción completa de la función.
+Esta función permite detectar los bordes verticales de una imagen utilizando el operador Sobel en la dirección X. Para ello, empleamos un kernel de 3×3 que compara los valores de intensidad de los píxeles ubicados a la izquierda y derecha de cada posición. Primero, convertimos los valores RGB de los píxeles vecinos a escala de grises utilizando la operación 0.21R + 0.72G + 0.07B. Posteriormente, multiplicamos estos valores por los elementos correspondientes del kernel Gx y sumamos los resultados. Calculamos el valor absoluto de esta suma para obtener la magnitud del cambio de intensidad. Finalmente, limitamos el resultado a un máximo de 255 y lo guardamos en los tres canales del píxel. Los bordes exteriores se colocan en negro para evitar acceder a posiciones fuera de la imagen.
 
 ## border_dy
 
-Descripción completa de la función.
+Esta función funciona de manera muy similar a border_dx, pero ahora buscamos detectar los bordes horizontales de la imagen. Para ello, utilizamos el operador Sobel en la dirección Y, representado mediante un kernel de 3×3 que permite identificar los cambios de intensidad entre los píxeles superiores e inferiores. Primero, convertimos los píxeles vecinos a escala de grises y multiplicamos sus intensidades por los valores correspondientes del kernel Gy. Posteriormente, sumamos los resultados y calculamos su valor absoluto para obtener la magnitud del cambio. Al igual que en la función anterior, limitamos el resultado a 255, lo guardamos en los tres canales del píxel y colocamos los bordes exteriores de la imagen en negro.
 
 ---
 
