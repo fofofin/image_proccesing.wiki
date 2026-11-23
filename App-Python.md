@@ -1,82 +1,54 @@
-# Instalación y Compilación
+# Aplicación de Escritorio en Python (Interfaz Gráfica)
 
-Esta guía detalla los requisitos y comandos necesarios para compilar el motor de procesamiento paralelo (`C` + `OpenMP`) en diferentes sistemas operativos, tanto como binario ejecutable como librería dinámica compartida.
-
----
-
-## Requisitos Previos
-
-* Compilador de C con soporte para **OpenMP** (`clang` + `libomp` en macOS, o `gcc` en Linux/Windows).
-* Archivos fuente del proyecto en el mismo directorio:
-  * `main.c` (para consola) o `interfaz.py` (para GUI)
-  * `transformaciones.c`
-  * `transformaciones.h`
-* Lote de imágenes de entrada en formato `.bmp` (24 bits sin compresión).
+La interfaz gráfica permite interactuar con el motor de procesamiento paralelo en **C + OpenMP** sin necesidad de utilizar la terminal, facilitando la selección dinámica de lotes de imágenes, filtros y parámetros de concurrencia.
 
 ---
 
-## 1. macOS (Apple Silicon / Intel)
+## 1. Arquitectura de Integración (`Python` $\leftrightarrow$ `C`)
 
-El compilador por defecto de macOS (`Apple Clang`) no incluye el entorno de ejecución de OpenMP, por lo que debe instalarse mediante **Homebrew**:
+Para mantener el rendimiento nativo del código en C y evitar el cuello de botella del *Global Interpreter Lock* (GIL) de Python, la aplicación utiliza una arquitectura de librería compartida:
 
-### Instalar `libomp` y dependencia de Python
+1. **Librería Dinámica (`libtransformaciones.dylib` / `.so`):** El código fuente en C expone la función puente `procesar_lote()`.
+2. **Enlace mediante `ctypes`:** Python envía de una sola vez el arreglo de rutas de las imágenes (de 1 a 10), una **máscara de bits** (`mascara_filtros`) con las transformaciones seleccionadas, el tamaño del *kernel* ($k$) y el número de hilos (`num_threads`).
+3. **Ejecución Paralela:** C abre la región `#pragma omp parallel for` para procesar las imágenes de manera concurrente, escribe los resultados en disco y devuelve el control a la interfaz junto con el tiempo total de ejecución.
+
+---
+
+## 2. Requisitos y Ejecución
+
+### Dependencias
+* **Python 3.x** con soporte para `tkinter` (`brew install python-tk` en macOS).
+* **Pillow (`PIL`):** Utilizada para renderizar las vistas previas en formato `.bmp` dentro de la ventana.
+
 ```bash
-brew install libomp python-tk
+pip3 install pillow
 ```
 
-### Compilar Ejecutable de Consola
-```bash
-clang -O2 -Xpreprocessor -fopenmp \
-  -I"$(brew --prefix libomp)/include" \
-  -L"$(brew --prefix libomp)/lib" \
-  -lomp main.c transformaciones.c -o procesador_bmp
-```
+### Ejecutar la Aplicación
+Una vez compilada la librería compartida en el mismo directorio, se ejecuta:
 
-### Compilar Librería Compartida (`.dylib`) para Python
 ```bash
-clang -O2 -shared -fPIC -Xpreprocessor -fopenmp \
-  -I"$(brew --prefix libomp)/include" \
-  -L"$(brew --prefix libomp)/lib" \
-  -lomp transformaciones.c -o libtransformaciones.dylib
+python3 interfaz.py
 ```
 
 ---
 
-## 2. Linux (Ubuntu / Debian / Fedora)
+## 3. Funcionalidades de la Interfaz
 
-En distribuciones Linux, `gcc` incluye soporte nativo para OpenMP mediante `libgomp`.
-
-### Instalar Herramientas
-```bash
-sudo apt update && sudo apt install build-essential python3-tk
-```
-
-### Compilar Librería Compartida (`.so`) para Python
-```bash
-gcc -O2 -shared -fPIC -fopenmp transformaciones.c -o libtransformaciones.so
-```
-
----
-
-## 3. Windows (MinGW-w64 / MSYS2)
-
-Utilizando el entorno **MSYS2 (MinGW64)** con `gcc`:
-
-### Compilar Librería Compartida (`.dll`)
-```bash
-gcc -O2 -shared -fPIC -fopenmp transformaciones.c -o libtransformaciones.dll
-```
-
----
-
-## Banderas de Compilación Explicadas
-
-| Bandera | Función |
+| Módulo | Descripción |
 | :--- | :--- |
-| `-O2` | Activa optimizaciones de velocidad del compilador (vectorización y desenrollado de bucles), reduciendo drásticamente el tiempo del filtro *Box Blur*. |
-| `-fopenmp` | Habilita las directivas `#pragma omp` y enlaza la librería de hilos paralelos. |
-| `-shared -fPIC` | Genera código independiente de posición para construir una librería dinámica (`.dylib` / `.so` / `.dll`). |
+| **Carga por lotes** | Selector de archivos que permite cargar entre **1 y 10 imágenes `.bmp`** simultáneamente. |
+| **Selector múltiple de filtros** | Casillas de verificación (*Checkboxes*) combinables mediante máscara de bits para aplicar de 1 hasta las 6 transformaciones en una sola corrida. |
+| **Control de hilos en vivo** | Selector numérico (`1` a `10`) para ajustar `num_threads` en OpenMP y comparar tiempos en tiempo real. |
+| **Configuración de Kernel** | Ajuste del tamaño del filtro *Box Blur* (valores impares desde `3` hasta `201`). |
+| **Visor de resultados** | Lista interactiva de los archivos generados en `salidas_bmp/` con vista previa inmediata al hacer clic. |
 
 ---
 
-[← Anterior: Benchmarks](Benchmarks) | [Volver al Home](Home)
+## 4. Captura de la Interfaz
+
+![Interfaz Gráfica Procesador BMP](captura_gui.png)
+
+---
+
+[← Anterior: Instalación y Compilación](Instalacion-y-Compilacion) | [Volver al Home](Home)
