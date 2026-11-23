@@ -1,3 +1,5 @@
+
+
 # Aplicación de Escritorio en Python (Interfaz Gráfica)
 
 La interfaz gráfica permite interactuar con el motor de procesamiento paralelo en **C + OpenMP** sin necesidad de utilizar la terminal, facilitando la selección dinámica de lotes de imágenes, filtros y parámetros de concurrencia.
@@ -47,8 +49,7 @@ python3 interfaz.py
 
 ## 4. Captura de la Interfaz
 
-![Interfaz Gráfica Procesador BMP](imagenes/inter.png)
-
+<img width="1014" height="692" alt="Captura de pantalla 2026-11-22 a la(s) 11 28 19 p m" src="https://github.com/user-attachments/assets/054e5138-2e0f-42e3-8cfe-a6ee1de3fb17" />
 ---
 
 [← Anterior: Instalación y Compilación](Instalacion-y-Compilacion) | [Volver al Home](Home)
