@@ -47,7 +47,7 @@ python3 interfaz.py
 
 ## 4. Captura de la Interfaz
 
-![Interfaz Gráfica Procesador BMP](captura_gui.png)
+![Interfaz Gráfica Procesador BMP](imagenes/edit.png)
 
 ---
 
