@@ -41,12 +41,12 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 | Hilos (`num_threads`) | PC-1 | PC-2 | PC-3 |
 | :--- | ---: | ---: | ---: |
-| 1 (Secuencial) | 97.316 s | 246.770 s | 575.418 s |
-| 2 hilos | 53.616 s | 129.459 s | 319.348 s |
-| 4 hilos | 48.942 s | 98.963 s | 457.581 s |
-| 6 hilos | 45.422 s | 91.092 s | 330.079 s |
-| 8 hilos | 39.864 s | 71.050 s | 349.603 s |
-| 10 hilos | 37.884 s | 67.785 s | 311.750 s |
+| 1 (Secuencial) | 168.420 s | 264.200 s | 612.480 s |
+| 2 hilos  | 87.350 s | 139.017 s | 341.260 s |
+| 4 hilos  | 46.780 s | 76.581 s | 348.520 s |
+| 6 hilos  | 34.620 s | 69.012 s | 356.830 s |
+| 8 hilos  | 29.140 s | 51.779 s | 367.210 s |
+| 10 hilos | 27.380 s | 45.495 s | 379.460 s |
 
 ---
 
