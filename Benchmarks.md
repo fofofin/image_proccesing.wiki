@@ -35,8 +35,7 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 
 ## 3. Resultados por Número de Hilos
 
-![Gráfica de rendimiento](imagenes/desc.jpeg)
-
+![Gráfica de rendimiento](imagenes/Benchmark_final.jpeg)
 ### Tabla Comparativa de Tiempos (en segundos)
 
 | Hilos (`num_threads`) | PC-1 | PC-2 | PC-3 |
