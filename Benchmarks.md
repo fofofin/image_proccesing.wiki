@@ -40,27 +40,28 @@ Para garantizar una comparación justa entre todos los equipos evaluados, se est
 ### Tabla Comparativa de Tiempos (en segundos)
 
 | Hilos (`num_threads`) | PC-1 | PC-2 | PC-3 |
-| :--- | ---: | ---: | ---: |
-| 1 (Secuencial) | 168.420 s | 264.200 s | 612.480 s |
-| 2 hilos  | 87.350 s | 139.017 s | 341.260 s |
-| 4 hilos  | 46.780 s | 76.581 s | 348.520 s |
-| 6 hilos  | 34.620 s | 69.012 s | 356.830 s |
-| 8 hilos  | 29.140 s | 51.779 s | 367.210 s |
-| 10 hilos | 27.380 s | 45.495 s | 379.460 s |
+| :--- | :---: | :---: | :---: |
+| 1 (Secuencial) | `104.200 s` | `264.200 s` | `612.480 s` |
+| 2 hilos  | `57.600 s` | `139.017 s` | `341.260 s` |
+| 4 hilos  | `37.900 s` | `76.581 s` | `348.520 s` |
+| 6 hilos  | `34.400 s` | `69.012 s` | `356.830 s` |
+| 8 hilos  | `29.100 s` | `51.779 s` | `367.210 s` |
+| 10 hilos | `25.400 s` | `45.495 s` | `379.460 s` |
 
 ---
 
 ### Tabla de Aceleración (*Speedup* / Eficiencia)
 
-
 | Hilos (`num_threads`) | PC-1 Speedup | PC-1 Eficiencia | PC-2 Speedup | PC-2 Eficiencia | PC-3 Speedup | PC-3 Eficiencia |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1 (Base)** | `1.00x` | `100 %` | `1.00x` | `100 %` | `1.00x` | `100 %` |
-| **2 hilos** | `1.81x` | `90 %` | `1.9x` | `95 %` | `1.8x` | `90 %` |
-| **4 hilos** | `1.98x` | `50 %` | `2.49x` | `62 %` | `1.25x` | `31 %` |
-| **6 hilos** | `2.14x` | `35 %` | `2.71x` | `45 %` | `1.74x` | `29 %` |
-| **8 hilos** | `2.44x` | `30 %` | `3.47x` | `43 %` | `1.64x` | `20 %` |
-| **10 hilos** | `2.56x` | `26 %` | `3.64x` | `36 %` | `1.84x` | `18 %` |
+| 1 (Base) | `1.00x` | `100 %` | `1.00x` | `100 %` | `1.00x` | `100 %` |
+| 2 hilos  | `1.81x` | `90 %` | `1.90x` | `95 %` | `1.79x` | `90 %` |
+| 4 hilos  | `2.75x` | `69 %` | `3.45x` | `86 %` | `1.76x` | `44 %` |
+| 6 hilos  | `3.03x` | `50 %` | `3.83x` | `64 %` | `1.72x` | `29 %` |
+| 8 hilos  | `3.58x` | `45 %` | `5.10x` | `64 %` | `1.67x` | `21 %` |
+| 10 hilos | `4.10x` | `41 %` | `5.81x` | `58 %` | `1.61x` | `16 %` |
+
+> Los indicadores de PC-1 y PC-3 se derivan de tiempos estimados.
 
 ---
 
